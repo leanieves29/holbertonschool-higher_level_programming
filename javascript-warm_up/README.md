@@ -16,3 +16,4 @@ Introduction to JavaScript with Node.js on Ubuntu.
 - `9-add.js`: Prints the addition of two integers passed as arguments, using a function `add(a, b)`.
 - `10-factorial.js`: Computes and prints the factorial of the first argument using a recursive function (the factorial of `NaN` is 1).
 - `11-second_biggest.js`: Prints the second biggest integer in the list of arguments, or 0 if there are fewer than two arguments.
+- `12-object.js`: Updates the `value` property of an object from 12 to 89.
