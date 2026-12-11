@@ -15,3 +15,4 @@ Introduction to JavaScript with Node.js on Ubuntu.
 - `8-square.js`: Prints a square of `X` characters, where the size is the first argument, or "Missing size" if it isn't a number.
 - `9-add.js`: Prints the addition of two integers passed as arguments, using a function `add(a, b)`.
 - `10-factorial.js`: Computes and prints the factorial of the first argument using a recursive function (the factorial of `NaN` is 1).
+- `11-second_biggest.js`: Prints the second biggest integer in the list of arguments, or 0 if there are fewer than two arguments.
