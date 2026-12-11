@@ -8,3 +8,4 @@ Introduction to JavaScript with Node.js on Ubuntu.
 - `1-multi_languages.js`: Prints three lines: "C is fun", "Python is cool" and "JavaScript is amazing".
 - `2-arguments.js`: Prints "No argument", "Argument found" or "Arguments found" depending on the number of arguments passed.
 - `3-value_argument.js`: Prints the first argument passed to the script, or "No argument" if none is passed.
+- `4-concat.js`: Prints the two arguments passed to the script in the format "<first> is <second>".
