@@ -9,3 +9,4 @@ Introduction to JavaScript with Node.js on Ubuntu.
 - `2-arguments.js`: Prints "No argument", "Argument found" or "Arguments found" depending on the number of arguments passed.
 - `3-value_argument.js`: Prints the first argument passed to the script, or "No argument" if none is passed.
 - `4-concat.js`: Prints the two arguments passed to the script in the format "<first> is <second>".
+- `5-to_integer.js`: Prints "My number: <first argument as an integer>", or "Not a number" if it can't be converted.
