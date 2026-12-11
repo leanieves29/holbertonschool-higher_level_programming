@@ -13,3 +13,4 @@ Introduction to JavaScript with Node.js on Ubuntu.
 - `6-multi_languages_loop.js`: Prints three lines ("C is fun", "Python is cool", "JavaScript is amazing") using an array of strings and a loop.
 - `7-multi_c.js`: Prints "C is fun" x times, where x is the first argument, or "Missing number of occurrences" if it isn't a number.
 - `8-square.js`: Prints a square of `X` characters, where the size is the first argument, or "Missing size" if it isn't a number.
+- `9-add.js`: Prints the addition of two integers passed as arguments, using a function `add(a, b)`.
