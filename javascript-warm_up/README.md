@@ -10,3 +10,4 @@ Introduction to JavaScript with Node.js on Ubuntu.
 - `3-value_argument.js`: Prints the first argument passed to the script, or "No argument" if none is passed.
 - `4-concat.js`: Prints the two arguments passed to the script in the format "<first> is <second>".
 - `5-to_integer.js`: Prints "My number: <first argument as an integer>", or "Not a number" if it can't be converted.
+- `6-multi_languages_loop.js`: Prints three lines ("C is fun", "Python is cool", "JavaScript is amazing") using an array of strings and a loop.
