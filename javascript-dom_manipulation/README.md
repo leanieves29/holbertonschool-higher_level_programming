@@ -1,0 +1,7 @@
+# JavaScript - DOM manipulation
+
+Introduction to changing a web page with JavaScript in the browser (Chrome 57 or later), without reloading the HTML.
+
+## Files
+
+- `0-script.js`: Updates the text color of the `header` element to red (`#FF0000`) using `document.querySelector`.
