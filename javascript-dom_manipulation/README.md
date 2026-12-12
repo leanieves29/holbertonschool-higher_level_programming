@@ -12,3 +12,4 @@ Introduction to changing a web page with JavaScript in the browser (Chrome 57 or
 - `5-script.js`: Changes the `header` text to `New Header!!!` when the user clicks the element with id `update_header`.
 - `6-script.js`: Fetches a Star Wars character with the Fetch API and displays its name in the element with id `character`.
 - `7-script.js`: Fetches all Star Wars movies and lists their titles in the `ul` with id `list_movies`.
+- `8-script.js`: Fetches the French translation of "hello" and displays it in the element with id `hello`. Works when loaded from the `<head>` tag.
