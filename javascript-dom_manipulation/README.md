@@ -5,3 +5,4 @@ Introduction to changing a web page with JavaScript in the browser (Chrome 57 or
 ## Files
 
 - `0-script.js`: Updates the text color of the `header` element to red (`#FF0000`) using `document.querySelector`.
+- `1-script.js`: Turns the `header` text red (`#FF0000`) when the user clicks the element with id `red_header`.
