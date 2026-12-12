@@ -9,3 +9,4 @@ Introduction to changing a web page with JavaScript in the browser (Chrome 57 or
 - `2-script.js`: Adds the class `red` to the `header` element when the user clicks the element with id `red_header`.
 - `3-script.js`: Toggles the `header` class between `red` and `green` when the user clicks the element with id `toggle_header`.
 - `4-script.js`: Adds `<li>Item</li>` to the `ul` with class `my_list` when the user clicks the element with id `add_item`.
+- `5-script.js`: Changes the `header` text to `New Header!!!` when the user clicks the element with id `update_header`.
