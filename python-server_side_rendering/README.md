@@ -5,3 +5,4 @@
 - `task_00_intro.py`: Generates one invitation file per attendee from a template.
 - `template.txt`: The invitation template.
 - `task_01_jinja.py`: Flask app with home, about and contact pages that share a header and footer.
+- `task_02_logic.py`: Flask app that lists the items from `items.json` with a Jinja loop and condition.
