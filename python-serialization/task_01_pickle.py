@@ -33,4 +33,4 @@ class CustomObject:
             with open(filename, "rb") as file:
                 return pickle.load(file)
         except Exception:
-                return None
+            return None
