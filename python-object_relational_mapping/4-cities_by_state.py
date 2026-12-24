@@ -1,6 +1,6 @@
 #!/usr/bin/python3
 """
-Lists all states from a MySQL database.
+Lists all cities with their state names from a MySQL database.
 """
 
 import MySQLdb
