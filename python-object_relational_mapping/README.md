@@ -2,6 +2,12 @@
 
 This project introduces Object Relational Mapping (ORM) concepts using Python, MySQL, MySQLdb and SQLAlchemy.
 
+## Project
+
+- **Program:** Holberton School, Full-Stack Software Engineering
+- **Topic:** Databases and object-relational mapping
+- **Tools used:** Python 3, MySQL, MySQLdb, SQLAlchemy
+
 ## Learning Objectives
 
 - Connect Python applications to MySQL databases

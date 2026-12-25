@@ -2,6 +2,12 @@
 
 Python and Flask exercises that build pages and files from templates and data.
 
+## Project
+
+- **Program:** Holberton School, Full-Stack Software Engineering
+- **Topic:** Templating and server-side rendering
+- **Tools used:** Python 3, Flask, Jinja, SQLite, JSON, CSV
+
 ## Files
 
 | File | Description |
